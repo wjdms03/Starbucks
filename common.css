@@ -1,0 +1,162 @@
+/*폰트*/
+@font-face {
+    font-family: 'NanumBarunGothic';
+    src: url('//cdn.jsdelivr.net/font-nanumlight/1.0/NanumBarunGothicWeb.eot');
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'NanumBarunGothic';
+    src: url('//cdn.jsdelivr.net/font-nanumlight/1.0/NanumBarunGothicWebBold.eot');
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'NanumBarunGothic';
+    src: url('//cdn.jsdelivr.net/font-nanumlight/1.0/NanumBarunGothicWebLight.eot');
+    font-weight: 300;
+    font-display: swap;
+}
+/*폰트 모두 적용*/
+*:not(.material-icons-round){
+    font-family: 'NanumBarunGothic' !important; /*가장 우선으로*/
+    color: #333;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    box-sizing: border-box;
+}
+img{ /*inline인 이미지를 block 요소로 바꿔서 공백없게 함*/
+    display: block;
+}
+a{
+    text-decoration: none;
+}
+.inner{
+    width: 1200px;
+    margin: 0 auto; /*inner 가운데 설정 : 좌우를 auto로 해서 마진 영역 자동으로 설정.*/
+    /* background-color: cadetblue; */
+    position: relative;
+    /* background-color: darkolivegreen; */
+}
+
+body{
+    height: 3000px;
+}
+
+.btn{
+    width: 130px;
+    padding: 10px;
+    border: 2px solid #333;
+    border-radius: 5px;
+    color: #333;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    transition: .4s;
+    display: block;
+}
+.btn:hover{
+    background-color: #333;
+    color: #fff;
+    text-decoration: underline;
+}
+.btn.btn-reverse{
+    background-color: #333;
+    color: #fff;
+}
+.btn.btn-reverse:hover{
+    background-color: transparent;
+    color: #333;
+}
+.btn.btn-white{
+    border-color: #fff;
+    color: #fff;
+}
+.btn.btn-white:hover{
+    background-color: #fff;
+    color: #333;
+}
+.btn.btn-white_2{
+    border-color: transparent;
+    color: #fff;
+    border-color: #fff;
+}
+.btn.btn-white_2:hover{
+    background-color: #fff;
+    color: #1e3932;
+}
+.btn.btn-gold{
+    background-color: #d0923e;
+    color: #d0923e;
+}
+.btn.btn-gold:hover{
+    background-color: #d0923e;
+    color: #fff;
+}
+.btn.btn-gold_2{
+    background-color: transparent;
+    color: #d0923e;
+    border: 2px solid #d0923e;
+}
+.btn.btn-gold_2:hover{
+    background-color: #d0923e;
+    color: #fff;
+    border-color: #d0923e;
+}
+.btn.btn-red{
+    background-color: transparent;
+    color: #fff;
+    border-color: #fff;
+}
+.btn.btn-red:hover{
+    background-color: #fff;
+    color: #ee0000;
+}
+.btn.btn-green{
+    background-color: #00704A;
+    color: #fff;
+    border: 2px solid #00704A;
+}
+.btn.btn-green:hover{
+    background-color: #fff;
+    color: #00704A;
+    /* border: 2px solid #fff; */
+}
+
+/* 깜빡거리며 나왔다 사라지기 */
+.back-to-position{
+    opacity: 0;
+    transition: 1.5s;
+}
+.show .back-to-position{
+    opacity: 1;
+}
+
+/* 왼 -> 오 */
+.back-to-position.to-right{
+    transform: translateX(-150px);
+}
+/* 오 -> 왼 */
+.back-to-position.to-left{
+    transform: translate(150px);
+}
+
+.show .back-to-position.to-left,
+.show .back-to-position.to-right{
+    transform: translateX(0);
+}
+
+.show .back-to-position.delay-1{
+    transition-delay: .4s;
+}
+.show .back-to-position.delay-2{
+    transition-delay: .7s;
+}
+.show .back-to-position.delay-3{
+    transition-delay: .9s;
+}
+.show .back-to-position.delay-4{
+    transition-delay: 1.2s;
+}
